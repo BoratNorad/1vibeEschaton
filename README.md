@@ -6,8 +6,8 @@ Every nuke is a face-down token flying down a public lane. Its target and payloa
 
 ## Play
 
-- **Web (GitHub Pages):** https://boratnorad.github.io/eschaton/
-- **Render:** [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/BoratNorad/eschaton)
+- **Web (GitHub Pages):** https://boratnorad.github.io/1vibeEschaton/game/
+- **Render:** [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/BoratNorad/1vibeEschaton)
 - **Locally:** open `game/index.html` in a browser. There is no build step and nothing to install.
 
 Modes: vs AI (three AI doctrines: Hawk, Dove, Gambler), hotseat, How to Play, and a Codex of all units and research.
