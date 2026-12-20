@@ -127,7 +127,7 @@ function evText(ev, me) {
     case 'taboo': return `THE NUCLEAR TABOO IS BROKEN by ${who(ev.player)}`;
     case 'contact': return `Contact! hidden unit revealed at ${xy(ev.at)}`;
     case 'end': return `GAME OVER: winner ${ev.winner === me ? 'YOU' : ev.winner === 1 - me ? 'ENEMY' : ev.winner} (${ev.reason})`;
-    case 'fly': case 'doom': case 'bounce': return null;
+    case 'fly': case 'doom': case 'bounce': case 'phantom': case 'research': return null; // phantom must look like a real launch
     default: return ev.t + ' ' + JSON.stringify(ev).slice(0, 120);
   }
 }

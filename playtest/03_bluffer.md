@@ -29,3 +29,13 @@ Net: I paid 9 Doom and 2 IP. Red paid 12 Doom, 4 Infamy (= 4 armistice points) a
 - T11-T13: **Red ran Raven recall bluffs on me twice.** It launched a Raven, flew it into my radar (zone over capital/ABM, then lab/radar), and recalled it the turn before it would enter my SAM's radius 2. My SAM charges were never spent, so the bluff cost Red 3 net Doom each time and cost me nothing. I hold **no standing orders**, so there is nothing for Red to bait. **A player with no LoW cannot be baited.** Against an LoW-prone opponent, not arming LoW strictly dominates.
 
 Ledger update: 3 bait trips cost me net 12 Doom and 2 IP. Red paid 18 Doom and 6 Infamy and sent 3 real warheads: 2 intercepted, 1 landed for city + ABM + division (but that also gave me the taboo rally). Red's 2 Raven bluffs gained it nothing.
+
+### Turns 14-21
+- T14-T16: Fourth Raven bait. **Red's LoW did NOT fire** (its silo was apparently unarmed). I recalled for net 3 Doom, so this was a pure loss. The LoW farm is not guaranteed, but 3 of 4 trips worked.
+- T16: **Hidden sub pays off.** The Leviathan had sat at (0,7) for 13 turns. It fired an SLBM W2 air burst at (2,5), outside Red ABM radius: **6 divisions, a cannon and a city** destroyed. Score went 69-65 to 66-57.
+  - **Leak observed:** in the same turn Red's public W1 count fell 4->3 with no W1 revealed anywhere. The destroyed cannon (1,4) had been carrying a hidden shell, and the shell silently left the public count. So killing a cannon tells you whether it had a shell.
+- T17: My sub moved north into a hidden **Red sub at (0,5)**: "Contact! hidden unit revealed". Nice emergent sonar ping.
+- T17 and T20: Red's hidden TEL (launch, then scoot) hit me twice with W2s around (6,9): cannon, 6 divisions, recon and my radar (twice). **The TEL is the most effective deception unit in the game.** It is hidden, it is cheap in Doom (+3), and it cannot be targeted unless a Recon happens to be within 2. My recon did reveal it on T19, along with "cannon (4,6) shell!", but I had nothing in reach to kill it.
+- T19: Spire W2 air burst at (10,9), 4 divisions deleted (the missile never entered Red radar, so it couldn't trip LoW). T20: SLBM W2 air burst at (4,5), 2 divisions, the shelled cannon and a radar deleted.
+- T20: **Phantom leak.** At Brink, a phantom "ENEMY spire m179" was generated for me, and the harness printed the raw event `phantom {"t":"phantom","missile":"m179","vis":0}`. The phantom also "launched from (7,0)": that is a Red Raven cell, not a Spire or sub, and Red's real Spire at (10,0) showed reload 0. Three independent tells that it was fake.
+- T11-T18: Red's Raven bluffs (launch, then recall just before SAM range) happened 3 times. They had zero effect on me.

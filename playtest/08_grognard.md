@@ -40,3 +40,30 @@ tier 3 general response held back. Research: K7 Second-Strike (Ride Out) -> K2 F
 - The **W1 is nearly useless militarily** (1 cell). A 50%-per-turn conventional gun beats a one-shot
   single-cell nuke that breaks the taboo. So tier 2 of Flexible Response never becomes attractive
   against a dispersed enemy; only W2 (radius 1) matters. Real TNWs were *area* weapons.
+
+### T17–T30 notes and result
+- T17–26: pure conventional grind. My guns on row 5–6, divisions on row 7, artillery killing 2–4
+  divisions a turn. Blue built ~45 divisions and kept feeding them into my guns (a WW1 meat grinder,
+  not a Cold War front). Two more Raven sorties were met by SAMs: both decoys, one recalled.
+- **The score function enforces the taboo by itself.** Divisions are worth 0 points; first use costs
+  4 Infamy and hands the victim +5 Resolve. A W2 on a 9-division cluster = −9 points swing for me, so
+  tier 2 of Flexible Response is *never* rational on points. Good lesson ("the bomb does not take
+  ground"), but it also means the firebreak is enforced by bookkeeping, not by fear of what comes next.
+- C3 Propaganda (+1 Resolve/turn while Doom < 50) was worth more than any weapon: +13 points over the
+  game. **Keeping Doom low is directly profitable** — nice, it rewards crisis stability.
+- T27: Blue broke the taboo: TEL W2 air burst on my western flank (5 units, no SAM coverage there).
+  I got +5 Resolve, +4 IP. My K7 Ride-Out fired both legs (Spire -> their silo, SLBM -> their C3I hub).
+- T28: Blue SLBM W2 killed **my Leviathan** at (0,3): it had been revealed by its own launch the turn
+  before and never moved. Lesson taught correctly (a boomer that fires is a boomer that dies) but
+  harsh: the Ride-Out launch auto-revealed it and I had no chance to move before the counter-shot.
+- T28–30: my Spire's missile crossed Blue's radar -> **Blue LoW fired their Spire 3 turns running**
+  (W1 ground, then W2 ground on my silo). My W2 ground then killed their (empty) silo. Textbook
+  use-it-or-lose-it: LoW let their silo shoot before my counterforce warhead landed, and my own silo
+  died to the reply. Counterforce against an LoW-postured silo = shooting an empty hole.
+- Last-turn horizon: on T30 nothing I fire can land and nothing I hold deters. Deterrence evaporates at
+  a known end date (classic finite-horizon backward induction). The AI still LoW-fired into it.
+
+**Result: Red wins armistice, 90 vs 73.** Taboo broken by Blue on T27. Doom peaked at 39.
+Doctrine verdict: Flexible Response worked *because* defense (SAM/ABM) and a secure second strike
+made every Blue bluff cost Doom while I stayed below the nuclear threshold. Tier 2 never fired;
+tier 3 fired only automatically. The strongest strategic lesson in the game was "ride it out".

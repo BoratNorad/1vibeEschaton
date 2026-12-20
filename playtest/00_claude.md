@@ -56,3 +56,36 @@ This was the most dramatic turn of any game I've seen. Simultaneous orders plus 
 - *Defense:* my SAM intercepted the TEL missile, revealing a W2. Both ABM shots on the Spire missile missed (9% chance). It was only a W1 ground, and my hardened Spire survived on 1 HP.
 - *Cannon:* fired its W1 shell before it could be killed.
 - *Score:* Doom 45, Resolve 23 vs 32, armistice score 60 vs 77. I'm behind because **breaking the taboo cost me Infamy 4 and gave Red +5 Resolve and +4 IP**, and Red has since destroyed one of my cities. Red is ahead on points even though I killed far more units. Resolve and score don't care about unit kills at all.
+
+**T11–T13.**
+- *Defense:* the v1.1 auto-engage rule paid off when my ABM shot down a surprise SLBM W2 from Red's hidden sub.
+- *Counterforce:* my W2 ground burst destroyed Red's Spire.
+- *Sub duel:* my sub killed Red's revealed sub (subs live only in sea columns 0/12, so they're always on each other's lanes. Neat geometry).
+- **Standing orders bite back:** Red nuked my radar, which **auto-fired my Ride-Out order** at Red's city (10,4). That was a countervalue escalation I'd pre-committed to three turns earlier and no longer wanted. It's exactly the commitment-device logic the design is after.
+
+**T14–T17: Midnight.**
+- *Defense:* a SAM built that very turn auto-engaged and killed **two** Red TEL W2s.
+- *The death clock:* Doom 76 put me past Midnight. I had more Infamy (6 vs 2), so I drained 2 Resolve/turn to Red's 1. **That's a death clock for whoever broke the taboo.**
+- *De-escalation:* I tried one quiet turn (Doom −3), but the AI kept launching.
+- *Gamble:* my sub's W2 ground burst on Red's capital landed (both ABM shots missed), taking Red **24 → 11 Resolve**.
+
+**T18–T19: lost by decapitation.**
+- *Kill shot denied:* my revealed sub sat on the front sea row (0,7) and was sunk by *conventional artillery* before it reloaded.
+- *Chicken math:* a second capital hit would have collapsed Red, but Doom 84 + 10 risked hitting 100 (ESCHATON).
+- *End:* my center was gutted by TEL W2s, and on T19 a Red division walked into my capital. **Final: Red wins by decapitation on T19.** Resolve 4 vs 10, Doom 84, Infamy 8 vs 2.
+- *Spite option:* I declined to drive Doom to 100 out of spite, but I easily could have. **A losing player holds an Eschaton veto.**
+
+## Verdict (Claude, as player and designer)
+
+**The core works.** T8 (simultaneous strikes, a hidden sub reveal, an LoW auto-fire) and T12 (my own Ride-Out firing at a city I no longer wanted to hit) were genuinely great moments. The radar "predicted zone" makes interception a real allocation puzzle, and SAM/ABM auto-engage makes defense worth buying.
+
+**Biggest problems, in my order:**
+1. **Taboo + Midnight make first use a slow suicide, regardless of military result.** I killed about 3× more units and still lost every Resolve race. Breaking the taboo gives Infamy, Infamy gives faster Midnight drain, and Midnight is permanent because the AI keeps launching. The two penalties stack. Fix: drop the rally IP, or apply the Midnight extra drain only while the Infamy gap is ≥ 4, or let Infamy decay 1 per 3 quiet turns.
+2. **Timing order makes dispersal and shoot-and-scoot useless the turn you need them.** Moves resolve after impacts, and TEL scoot happens in the ground phase. TEL strikes at range ≤ 3 have zero warning, which undercuts the "nothing is instant" pillar. Fixes:
+   - (a) scoot resolves immediately after launch;
+   - (b) TEL minimum flight = 1 turn (it spawns, then moves next turn);
+   - (c) or a "brace" order: a unit may move *before* impacts if it hasn't attacked.
+3. **Score ignores what happened on the battlefield.** Armistice = Resolve + pop − Infamy, so unit kills, territory and structures barely count. Add destroyed enemy structures × 1 and territory ÷ 3.
+4. **The AI's economy snowballs** (6 divisions/turn), and conventional artillery (free, 50% kill, range 3, fires before movement) dominates the front more than nukes do. Cut to 33%, or have artillery fire after movement.
+5. **UX friction:** no research queue; can't move into a cell a friend vacates the same turn; build-site rules are opaque (lots of "illegal site").
+6. **Front-row sea cells (0,7)/(12,7) are in conventional artillery range.** Subs there die to free shots, so either that's intended, or artillery shouldn't hit subs.

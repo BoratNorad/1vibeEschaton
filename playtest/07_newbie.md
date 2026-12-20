@@ -43,3 +43,14 @@ Learned only from How to Play cards, Codex text (data.js), and CONTRACT "Orders"
 - T14: Payoff: my two ABM charges were both... one spent on their missile, which was a DECOY. Their SAM killed my real TEL W2 and let the decoy through. They out-decoyed me. Meanwhile my Spire air-burst destroyed a city, 2 cannons and 5 divisions. This turn was the most fun I've had: everything flying at once, reveals on interception. This is the game.
 - Doom only ~34 after 5 launches + a city strike; cooling 3/turn is generous. I don't feel the Doom pressure yet.
 - Can I assign two charges from one ABM to the same missile? Order was accepted, log only showed one roll — unclear if the second was used or refunded.
+
+## Turns 15-18
+- T15: Discovered that building an Industry on the front line gives you a forward spawn point (ground units are built adjacent to Industry). Felt very clever: 8 divisions spawned right on the front next turn.
+- T16: Spire W2 air on their artillery clump: cannon + 5 divisions gone. Their cannon had been killing a unit of mine every turn for 10 turns; relief.
+- T17: Leviathan air burst on their center (5 divisions + 2 radars, landed same turn). Then... THEIR Leviathan, which I had seen surface once at (12,4) and forgot about, put a W2 ground burst on my forward blob: 9 divisions + the new Industry gone in one hit. The How-To literally warned me ("one W2 deletes the whole mass") and I still did it. Fair, and memorable — but the UI never reminded me that a known enemy sub was within range of my blob. A "units at risk" overlay would be great.
+- T17: My units that I had ordered to move forward all died on their start cells (impacts happen before movement). Consistent now that I know it.
+- T18: Penetration Aids research proc'd ("interception defeated by penaids"), then the second ABM roll missed; spire W2 air killed 6 more. Very satisfying reveal.
+- T18: Doom hit 55 (Brink) and I got nervous; skipped launching one turn and it fell to 47. The 3/turn cooling makes Doom a resource you can "bank" — interesting, but means Brink is easy to dip in and out of.
+- My Resolve dropped 30 → 29 on T17 with no log line explaining why. Came back to 30 next turn. No idea.
+- IP is piling up (70+) because every legal build cell near my cities/industry is occupied. Spawn space, not money, is the real limiter, and the UI never says so — the build list just shrinks.
+- Score: 69 vs 81 and I've killed ~40 divisions to their ~20 of mine. I genuinely do not know what makes the score move. Killing units doesn't seem to.
