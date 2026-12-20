@@ -1,0 +1,13 @@
+# Render Blueprint: one-click static deploy of the Eschaton game.
+# Render dashboard -> New -> Blueprint -> pick this repo (or use the Deploy button in README).
+services:
+  - type: web
+    name: eschaton
+    runtime: static
+    buildCommand: "echo 'no build step'"
+    staticPublishPath: ./game
+    pullRequestPreviewsEnabled: false
+    headers:
+      - path: /*
+        name: Cache-Control
+        value: no-cache

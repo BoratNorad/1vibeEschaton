@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eschaton</title>
+<meta name="claude:search" content="Eschaton is an abstract two-player strategy game of tactical and strategic nuclear war played on a grid. Players move divisions, launch missiles with hidden payloads and decoys along visible lanes, assign interceptors, set launch-on-warning orders, and research a tech tree while a shared Doom track threatens mutual destruction. Looks like a war-room plotting table with blue and red pieces.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar"></header>
+  <main id="game">
+    <section id="boardWrap">
+      <div id="boardTools"></div>
+      <div id="boardBox">
+        <svg id="board" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Game board"></svg>
+        <div id="banner"></div>
+      </div>
+    </section>
+    <aside id="panel">
+      <nav id="tabs"></nav>
+      <div id="panelBody"></div>
+      <footer id="panelFoot"></footer>
+    </aside>
+  </main>
+</div>
+<div id="screen"></div>
+<div id="modal"></div>
+<div id="tooltip"></div>
+<div id="toast"></div>
+<script src="data.js"></script>
+<script src="engine.js"></script>
+<script src="ai.js"></script>
+<script src="ui.js"></script>
+</body>
+</html>
