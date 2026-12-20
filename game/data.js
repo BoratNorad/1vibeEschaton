@@ -125,7 +125,7 @@
     R('K2', 'Command & Doctrine', 'Flexible Response', 60, [], null, 'Your tactical launches (Cannon, Crockett, TEL, Reaper, Sapper) cost 1 less Doom.'),
     R('K3', 'Command & Doctrine', 'Dead Hand', 100, ['K1'], null, 'If you become Headless, every Spire, Hydra and Leviathan you own fires immediately (standing-order target, else the enemy\'s most populous city it can reach).'),
     R('K4', 'Command & Doctrine', 'Madman Doctrine', 80, [], null, 'Your arsenal counts are hidden from the opponent.'),
-    R('K5', 'Command & Doctrine', 'Brinkmanship', 70, [], null, 'Once per turn, Raise the Stakes: +5 Doom, opponent -2 Resolve.'),
+    R('K5', 'Command & Doctrine', 'Brinkmanship', 70, [], null, 'Once per turn, Raise the Stakes: +5 Doom and +1 Infamy to you; if Doom is then 50+, the opponent loses 2 Resolve. Counts as a launch (no Doom cooling that turn).'),
     R('K6', 'Command & Doctrine', 'Hotline', 50, [], null, 'If neither player launches this turn, Doom cools 8 instead of 3 and both players gain +1 Resolve.'),
     R('K7', 'Command & Doctrine', 'Second-Strike Doctrine', 70, [], null, 'Spires and Leviathans may hold Ride-Out standing orders: they fire only after one of your structures is destroyed by a nuke. Decoys and phantoms never trip them.')
   ];

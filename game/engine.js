@@ -684,8 +684,12 @@
    * view). Returns {orders: cleaned copy, errors}. Shared by validateOrders and
    * resolveTurn. A budget tracks IP, Fissile and arsenal across items. */
   function sanitizeOrders(state, p, orders) {
-    orders = orders || {};
+    orders = (orders && typeof orders === 'object') ? orders : {};
     var errors = [], clean = { actions: [], missileCmds: [], intercepts: [], builds: [], research: null, special: [] };
+    // Robustness (playtest crash): non-array order fields are dropped with an error.
+    ['actions', 'missileCmds', 'intercepts', 'builds', 'special'].forEach(function (k) {
+      if (orders[k] != null && !Array.isArray(orders[k])) { errors.push(k + ': must be an array'); orders = Object.assign({}, orders); orders[k] = []; }
+    });
     var pl = state.players[p], m = mods(state, p), d = D();
     if (state.over) return { orders: clean, errors: ['game over'] };
     var budget = { ip: pl.ip, fissile: pl.fissile, ars: JSON.parse(JSON.stringify(pl.arsenal || {})) };
@@ -898,7 +902,7 @@
       if (a.dial != null) {
         if (!m.dial) return 'needs Dial-a-Yield';
         var Y = D().PAYLOADS[pay].yield;
-        if (['W1', 'W2', 'W3'].indexOf(pay) < 0 || !(a.dial >= 1 && a.dial < Y)) return 'bad dial';
+        if (['W1', 'W2', 'W3'].indexOf(pay) < 0 || !Number.isInteger(a.dial) || !(a.dial >= 1 && a.dial < Y)) return 'bad dial';
       }
       if (consume) { if (!(ars[pay] > 0)) return 'no ' + pay + ' in arsenal'; ars[pay]--; }
     }
@@ -1199,7 +1203,10 @@
           var c = structById(state, s.city); pl.evacuate = s.city; c.evac = 2;
           log(state, PNAME[p] + ' evacuates the city at (' + c.x + ',' + c.y + ').');
         } else if (s.type === 'raiseStakes') {
-          addDoom(state, ctx, 5); state.players[enemyOf(p)].resolve -= 2;
+          // BALANCE v1.2 (playtest: 58/60 win rate): Raise counts as a launch (blocks cooling/Hotline),
+          // costs the raiser +1 Infamy, and only bleeds the opponent once Doom is at the Brink.
+          addDoom(state, ctx, 5); pl.launchedThisTurn = true; pl.infamy += 1;
+          if (state.doom >= D().DOOM.brink) state.players[enemyOf(p)].resolve -= 2;
           log(state, PNAME[p] + ' raises the stakes!');
         }
       });

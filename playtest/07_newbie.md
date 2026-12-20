@@ -54,3 +54,27 @@ Learned only from How to Play cards, Codex text (data.js), and CONTRACT "Orders"
 - My Resolve dropped 30 → 29 on T17 with no log line explaining why. Came back to 30 next turn. No idea.
 - IP is piling up (70+) because every legal build cell near my cities/industry is occupied. Spawn space, not money, is the real limiter, and the UI never says so — the build list just shrinks.
 - Score: 69 vs 81 and I've killed ~40 divisions to their ~20 of mine. I genuinely do not know what makes the score move. Killing units doesn't seem to.
+
+## Turns 19-22
+- T19: Leviathan SLBM at their center got intercepted (penaids ate the first hit, second ABM hit). Fine — that's the dice.
+- T20: TELs built at a forward Industry fire instantly at range 2-3 (speed 4). TEL W2 air cleared their center wall. Spire W2 air next to their city: city went 3 → 1 HP and THE SCORE MOVED (70-80 → 68-71). FINALLY understood: score is tied to city population / Resolve, not to units killed. 20 turns in. This should be on the Win card in one line.
+- T21: Leviathan moved 2 sea cells to sit on the capital's diagonal, then W2 GROUND burst on their Capital (hardened, so air would do nothing — I remembered!). Penaids beat one interceptor, the other missed. Capital 5 → 3 HP, Resolve 33 → 21, ABM and 6 guard divisions gone. Score flipped to 65-54 in my favour. Best moment of the game.
+- T22: Doom 76 → Midnight. I lost 2 Resolve, enemy lost only 1. Why the asymmetry? Not explained (maybe their Propaganda Ministry?). The UI says "both sides lose Resolve each turn" but doesn't say how much.
+- T22: TEL W2 at their last undamaged city got shot down by a SAM — I forgot SAMs hit TEL missiles and that Penetration Aids only covers *strategic* missiles. Codex is clear on this, my fault, but the targeting UI could warn "path crosses enemy SAM coverage".
+- T22: Spire can be built ON a crater (only legal site). Odd but OK.
+- IP 143 unspent: nowhere legal to build. Lots of wasted economy late game.
+- Decision point: I'm ahead 63-53 at Doom 79. Midnight drain hurts me more than them. Switching to "hold the lead, let Doom cool, intercept everything" for the armistice. That I could reason this out = the game's systems are legible once learned, just not *taught*.
+
+## Turns 23-30 (result: WIN by armistice, 66-50)
+- T23: "ENEMY launched spire from (9,2)" + "Radar contact: an enemy ICBM is inbound" — but (9,2) is a city, their public arsenal didn't change, and Doom went DOWN by 8 (Hotline cooling = nobody launched). I deduced it was a phantom. Felt like a genius. Spent one ABM charge anyway to be safe; it confirmed PHANTOM. Great mechanic — but it only works because I happened to understand Hotline cooling; a casual player would just panic. Good panic, though.
+- T23-27: Quiet turns. Hotline + Propaganda give +1/+1 Resolve per turn at low Doom, and the enemy's score climbed ~3/turn vs my ~1. My 10-point lead shrank to 4 by T28. Didn't understand why their score grew faster (they captured one of my Reactors — do structures count?).
+- T26: Enemy division walked into my back line and captured a Reactor. No warning, no "your structure is under threat" indicator.
+- T28: Panic, so one last double strike: Leviathan W2 ground on their Capital again + Spire W2 air on a city as a second target to split their ABMs. Penaids beat both first interceptions; the city shot died, the capital shot landed: Resolve 27 → 17, score 64-48. That's the winning move and it felt earned.
+- T28: Enemy division overran my crater-Spire (3 vs 0). Spires have 2 HP and are "hardened" but die to any division walking in — fine but surprising.
+- T29: My Leviathan, revealed after firing, was killed by artillery at sea on the next turn. Lesson (not in rules): move the sub after firing.
+- T30: AI launched an SLBM and a spire on the very last turn; game ended before they landed. Last-turn launches are free (no consequence) — possible exploit / anticlimax. Also Doom never mattered: peaked at 79, never threatened 100.
+- End: 426 IP and 97 Fissile unspent. Economy is massively oversupplied late; build sites are the cap.
+
+### Overall feel as a newbie
+- First 5 turns: confused but curious. Turns 9-22: genuinely gripping (missiles in flight, reveals, penaids, decoys, phantoms). Last 7 turns: coasting.
+- Would I play again after 10 minutes? Yes — but only because the T9 nuke landed and felt clever. If my first nuke had been the radius-0 W1 air burst I'd have felt cheated and possibly quit.

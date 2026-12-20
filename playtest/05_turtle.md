@@ -32,3 +32,14 @@ Doctrine: ABMs/SAMs/radar, K7 Ride-Out second strike, Leviathans, civil defense,
 - Breakdown: first use cost the hawk 6 Infamy total, but bought one city (-4 score to me net of rally) AND the cannon/TEL attrition that kept my army off the front. Territory (cells/5) decided the game, and territory is held by bodies, which the hawk can mass because I never countervalue-struck its economy (it built ~45 divisions).
 - Armistice score ignores military losses entirely. I killed ~40 Blue units over the game; worth 0 points. Nuking military targets also earns 0 points (and 0 Infamy after the taboo is broken).
 - Doom: peaked 66; my ride-outs contributed 6+6+6 (T12), 6 (T16), 6+6 (T24), 6 (T21), 6 (T29) = 54 of the Doom generated. The defender's automatic second strike is the biggest Doom source in the game.
+
+## Game 2 vs GAMBLER (Red, seed 343271046)
+
+### T1-T14 (taboo intact the whole time)
+- Opening: C3 Propaganda first (done T6), then K7. Forward SAMs at (4,4)/(8,4)/(6,5) on T2-T6, 2nd Leviathan T5. Propaganda: Resolve 30 -> 35 by T14 with Doom < 20 the whole time. This is the only "peace dividend" in the game and it is real (+1 score/turn).
+- Gambler researched W6 Penetration Aids first (an anti-defense node), then spammed Ravens + DECOYs (6 decoys in arsenal by T13).
+- **Raven recalls after SAM assignment, now 4 of 5 Ravens (hawk T11; gambler T7, T10, T11-ish):** each time I assigned 4-8 SAM charges to an inbound Raven, it was recalled the next turn (-3 Doom refund). The one that kept coming (m101) was a DECOY and cost me 3 SAM charges (miss, hit "defeated by penaids", hit). The AI's views do not include my intercept assignments, so this is presumably the AI reacting to SAM count/coverage on the path, i.e. **deterrence by denial is the one deterrence effect I can observe.** Note the recall also refunds Doom, so the bluff war is nearly free for the gambler while costing me finite charges.
+- Penetration Aids makes a 70% SAM need two hits: P(kill with 2 charges) = 49%. With A2 (85%) = 72%. A single SAM site (2 charges, 1 every 2 turns reload) cannot stop one penaid Raven reliably.
+- Conventional: the gambler's 2 cannons at row 8-9 out-shot my cannons every turn (whoever is closer fires first; range 3, instant). I lost ~1 unit/turn to artillery. Enemy divisions walked in and **captured my radar (6,4) and a front SAM (6,5)** — a cheap structure on the front line is a gift to the enemy (and the radar capture also blinded my zone prediction).
+- Builds of a structure resolve in phase 0, but the new struct id cannot be used in that turn's intercepts ("not your ABM/SAM"). Reactive SAM placement is always one turn late.
+- Score T14: 76 v 81. My Resolve lead (+5 from Propaganda) is cancelled by Blue cells (it holds more of the board with more bodies).

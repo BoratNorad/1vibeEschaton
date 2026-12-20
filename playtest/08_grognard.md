@@ -67,3 +67,34 @@ tier 3 general response held back. Research: K7 Second-Strike (Ride Out) -> K2 F
 Doctrine verdict: Flexible Response worked *because* defense (SAM/ABM) and a secure second strike
 made every Blue bluff cost Doom while I stayed below the nuclear threshold. Tier 2 never fired;
 tier 3 fired only automatically. The strongest strategic lesson in the game was "ride it out".
+
+## Game 2 — Red vs Gambler AI, doctrine "Counterforce first strike" (SIOP Option 1 / Schlesinger)
+Plan: disarm their silo and SSBN first, keep my own SSBN as a withheld reserve, then use the
+monopoly for escalation dominance. Research W1 Miniaturization (W2 cannon shells) -> C3.
+
+### T1–T11 notes
+- T2: Blue launched its Spire first (gambler). T3: I launched mine at their silo (W2 ground) the turn
+  their missile was inbound: launch-under-attack *and* first strike at once. Their missile was a
+  **DECOY aimed at my silo**, which was already empty. Mutual counterforce = two empty holes.
+- T4: my warhead crossed their radar -> **their silo had reloaded and LoW-fired** before my W2 landed.
+  So my "disarming" strike killed an empty silo, again. Use-it-or-lose-it works exactly as Kahn and
+  Wohlstetter warned. To actually disarm an LoW silo you must blind its radar first (I didn't have the
+  tools: no FOBS, no EMP, cannons out of range). Lovely emergent lesson.
+- T5: taboo broken by **me** (silo kill). +4 Infamy, Blue +5 Resolve: a 12-point armistice swing for
+  killing one hardened silo. The score heavily punishes counterforce-first.
+- T5–6: inference worked: Blue's public arsenal showed **0 DECOYS** left after two fizzles, so I knew
+  the inbound was real; my new ABM killed it (it was W2). Then Blue's SSBN revealed itself by firing
+  (decoy) at (0,8); my own SSBN sat 6 cells up the same sea column and killed it with a W1 air burst
+  **in the same resolution step** (impacts precede the sub's ground-phase move). By T6 Blue had no
+  silo and no SSBN: a complete splendid first strike in 4 turns. Too easy: a "secure second strike"
+  that is revealed for a whole turn after firing, and the board is so small that a sub on the same
+  coast is always within one turn's flight.
+- Post-taboo, tactical nukes are nearly free: no Infamy for military targets, only Doom. T10 two
+  W2 air-burst cannon shells (instant, uninterceptable) killed 7 divisions and shattered the front.
+  That *is* Tannenwald's "new world" after the line is crossed: the right lesson.
+- But Doom is the real brake: Blue's Raven launches (+6 each) plus my shells took Doom 24 -> 45 in
+  five turns. Blue recalls Ravens when SAMs are assigned and gets 3 Doom back, so bombers are a cheap,
+  repeatable coercion tool for the AI.
+- Score after the "won" counterforce campaign: **69 vs 83**. Disarming the enemy completely is worth
+  *negative* points on armistice. Only decapitation (entering the capital) cashes in escalation
+  dominance. Driving on (6,13) now.
