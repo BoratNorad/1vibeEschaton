@@ -6,7 +6,7 @@ Every nuke is a face-down token flying down a public lane. Its target and payloa
 
 ## Play
 
-- **Web (GitHub Pages):** https://boratnorad.github.io/1vibeEschaton/game/
+- **Web (GitHub Pages):** https://boratnorad.github.io/1vibeEschaton/
 - **Render:** [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/BoratNorad/1vibeEschaton)
 - **Locally:** open `game/index.html` in a browser. There is no build step and nothing to install.
 
