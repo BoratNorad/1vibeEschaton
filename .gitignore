@@ -4,3 +4,4 @@ Thumbs.db
 *.log
 .env
 _smoke.html
+playtest/saves/

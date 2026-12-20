@@ -1172,6 +1172,9 @@
     configure: function (player, cfg) { CONFIG[player] = Object.assign({}, CONFIG[player] || {}, cfg || {}); delete MEM[player]; },
     reset: function () { MEM = {}; CONFIG = {}; },
     doctrineOf: function (player) { return MEM[player] ? MEM[player].doctrine : null; },
+    // Persist AI memory across processes (used by tools/play.js).
+    exportState: function () { return JSON.parse(JSON.stringify({ MEM: MEM, CONFIG: CONFIG })); },
+    importState: function (st) { MEM = (st && st.MEM) || {}; CONFIG = (st && st.CONFIG) || {}; },
     debug: false
   };
 
