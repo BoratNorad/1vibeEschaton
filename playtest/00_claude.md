@@ -26,3 +26,33 @@ Save file: `playtest/saves/claude_g1` (seed 2026). Played through `game/tools/pl
 - **Research doesn't auto-continue.** After a node completes, `current` goes blank and RP accrues to nothing until you pick again. UX: offer a research queue, or auto-pick the cheapest available node.
 - **Orders validation:** you can't move into a cell a friendly unit is leaving this turn, even though the resolver handles move chains. That's a big source of friction in order entry.
 - **Conventional artillery is efficient** (50% kill on any 1-HP unit at range 3, free, every turn). It dominates the early front more than nukes do. Probably fine, but watch it.
+
+**T6–T7.** Red's artillery deleted 4 of my front-line divisions over two turns.
+- *Timing:* "Retreat" doesn't work against same-turn artillery, because artillery resolves before movement and attacks use start-of-turn positions.
+- *Red:* built **6 divisions in one turn**. The AI's economy snowballs.
+- *Me:* moved my Leviathan into a lane on Red's massed left wing.
+
+**T8: the taboo breaks, and the core mechanic is fantastic.** I fired a simultaneous triple strike:
+1. Sub W2 air burst on 6 massed units (all died, including both cannons and a Crockett).
+2. A hidden W1 shell on the second cannon.
+3. A TEL W2 at Red's industry/lab/radar cluster.
+
+In the **same resolution**:
+- A Red sub I never saw at (0,4) fired a W2 into my massed center. It killed my cannon, TEL, 2 divisions and **both of my radars**.
+- My SLBM entering Red's radar **tripped Red's Launch-on-Warning order**, and their Spire auto-fired at my Spire.
+
+This was the most dramatic turn of any game I've seen. Simultaneous orders plus standing orders make the exact story the design wants.
+
+**BUG/RULES: shoot-and-scoot is useless against same-turn strikes.** The scoot resolves in the ground phase, *after* impacts, so my TEL died before moving. Fix: resolve the scoot right after the TEL's launch, before flight and impacts.
+
+**T9.**
+- *My hits:* the TEL W2 landed and destroyed Red's Industry, Lab, Radar and a Recon.
+- *Red's hit:* a TEL W2 at (10,9) killed 4 divisions **and destroyed my city at (10,10)**. My dispersal moves happened *after* impact (same timing problem).
+- **Lesson:** dispersal is a *next-turn* decision. You must disperse before the threat is visible. Interesting, but it makes TEL strikes (flight time of 1 turn, invisible on launch turn) much stronger than the "Flight Time" pillar intends. TELs effectively have zero warning.
+- *Me:* launched a counterforce W2 ground burst from my Spire at Red's Spire (3-turn flight up column 10).
+
+**T10: the radar track works.**
+- *Zones:* Red's Spire missile showed predicted zone = my Spire. The TEL missile showed zone (9,7)–(9,9) = my cannon.
+- *Defense:* my SAM intercepted the TEL missile, revealing a W2. Both ABM shots on the Spire missile missed (9% chance). It was only a W1 ground, and my hardened Spire survived on 1 HP.
+- *Cannon:* fired its W1 shell before it could be killed.
+- *Score:* Doom 45, Resolve 23 vs 32, armistice score 60 vs 77. I'm behind because **breaking the taboo cost me Infamy 4 and gave Red +5 Resolve and +4 IP**, and Red has since destroyed one of my cities. Red is ahead on points even though I killed far more units. Resolve and score don't care about unit kills at all.
